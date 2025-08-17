@@ -1,0 +1,2 @@
+# EduPredict
+Student Success Predictor
